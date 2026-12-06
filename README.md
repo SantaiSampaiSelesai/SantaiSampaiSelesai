@@ -1,7 +1,11 @@
-Hi, I'm Allan from Indonesia.
+### Hi, I'm Allan 👋
 
-I fix small bugs in open-source projects I use. So far: TanStack Table, Svelte, aiohttp, Radix, Lingui, MUI and date-fns.
+Developer from Indonesia, getting started with open-source contributions.
 
-I use Claude to help with the code, and I add a test that fails without the fix before opening a PR.
+I mainly work on small bug fixes and documentation improvements, and I try to include a test with every fix.
 
-If something in my PR is off, just say so in the review and I'll change it.
+**Recent contributions:** TanStack Table · Svelte · aiohttp · Radix Primitives · Lingui · Material UI · date-fns
+
+**Stack:** TypeScript · React · Vue · Python
+
+Always happy to get feedback on my pull requests.
