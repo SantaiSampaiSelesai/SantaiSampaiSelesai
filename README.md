@@ -1,11 +1,9 @@
 ### Hi, I'm Allan 👋
 
-Developer from Indonesia, getting started with open-source contributions.
+Developer from Indonesia. I fix bugs, improve docs and add Indonesian translations in open-source projects, with a test for every fix where I can.
 
-I mainly work on small bug fixes and documentation improvements, and I try to include a test with every fix.
+**Merged work in:** ChurchCRM (70+ PRs) · sno-ai agent-skills · Tabularis · Lingui · Radix Primitives · Nitro
 
-**Recent contributions:** TanStack Table · Svelte · aiohttp · Radix Primitives · Lingui · Material UI · date-fns
+**Stack:** PHP · TypeScript · JavaScript · React · Python
 
-**Stack:** TypeScript · React · Vue · Python
-
-Always happy to get feedback on my pull requests.
+Feedback on my pull requests is always welcome.
